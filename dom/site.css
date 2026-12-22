@@ -11,3 +11,21 @@ dialog{background:var(--ink);color:var(--w);width:100%;max-width:100%;height:100
 #contact .instagram,#contact .telegram{display:flex;width:fit-content;align-items:center;gap:9px;margin-top:34px;font-size:clamp(14px,3.8vw,17px);padding:14px 18px}
 
 #contact .telegram{margin-top:12px}
+
+.tariff-note {
+  margin: 6px 0 24px;
+  padding: clamp(20px, 3vw, 36px);
+  background: #eae3d6;
+  border-left: 3px solid var(--gold);
+  line-height: 1.55;
+  scroll-margin-top: 90px;
+}
+.tariff-note h3 {
+  margin: 0 0 16px;
+  font-size: clamp(24px, 2.5vw, 36px);
+  line-height: 1.12;
+}
+.tariff-note p { margin: 0 0 12px; }
+.tariff-note p:last-child { margin-bottom: 0; }
+.tariff-note strong { font-size: 1.15em; }
+.tariff-note a { text-underline-offset: 3px; }
